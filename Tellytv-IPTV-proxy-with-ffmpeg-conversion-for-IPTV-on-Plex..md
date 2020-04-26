@@ -4,7 +4,7 @@ I am assuming you have a plex media server installed and setup.
 ![](https://raw.githubusercontent.com/wiki/tellytv/telly/images/windows/windows-00b.png)
 ## tellytv
 tellytv config
-`##### telly.config.toml
+```##### telly.config.toml
 [Discovery]                                    
   Device-Auth = "telly123"                     
   Device-ID = 987654321                         
@@ -40,8 +40,6 @@ tellytv config
   Filter = ""
   FilterKey = ""
   FilterRaw = false
-  Sort = ""`
-
-
+  Sort = ""```
 
 ### ffmpeg
