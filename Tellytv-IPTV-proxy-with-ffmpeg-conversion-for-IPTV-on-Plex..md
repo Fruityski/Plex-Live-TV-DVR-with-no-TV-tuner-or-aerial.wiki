@@ -9,7 +9,7 @@ He also provides XML EPG files for channels which we will need later.
 
 Although I personally use as I find it works much better. 
 https://nzxmltv.github.io/xmltv/guide.xml 
-
+***
 ## Installation: 
 Now you have the required files you can start. 
 ### FFMpeg
@@ -24,11 +24,13 @@ Now you can test that its installed correctly!
 4) From command prompt print ```ffmpeg -codecs```
 If you get a list of codecs you have successfully installed FFMpeg. 
 
-
+***
 
 ## tellytv
 1) From the root directory of your Tellytv.exe create a text file called telly.config.toml
 With the contents below: 
+Note ensure that this file is called ```telly.config.toml``` and not ```telly.config.toml.txt```
+I recommend that you use something like [Notepad++](https://notepad-plus-plus.org/downloads/) to do so. 
 
 **telly.config.toml**
 ```telly.config.toml
@@ -72,13 +74,12 @@ With the contents below:
   FilterRaw = false
   Sort = ""
 ```
+***
 ## Installation from Plex. 
-1) Now to add everything to plex.
-* Telly has a wonderful guide with how to install telly on Plex [here](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex)
+Now to add everything to plex.
+1) Telly has a wonderful guide on how to install telly on Plex [here](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex)
 
-However, I recommend for New Zealand Freeview that you add https://nzxmltv.github.io/xmltv/guide.xml
-
-When you are presented with XMLTV Guide step from the DVR Setup. 
+2) However, I recommend for New Zealand Freeview that you add https://nzxmltv.github.io/xmltv/guide.xml when you are presented with XMLTV Guide step from the DVR Setup. 
 
 
 Cheers, and Enjoy. 
