@@ -1,5 +1,6 @@
 ## Overview
-I am assuming you have a plex media server installed and setup with **plex pass**. 
+I am assuming you have a plex media server installed and setup with **plex pass**.
+ 
 1) Download [Tellytv](https://github.com/tellytv/telly/releases/tag/1.1.0.6)
 ![](https://raw.githubusercontent.com/wiki/tellytv/telly/images/windows/windows-00b.png)
 2) Download [FFMpeg](https://www.ffmpeg.org/download.html#build-windows)
@@ -80,8 +81,11 @@ Now to add everything to plex.
 1) Telly has a wonderful guide on how to install telly on Plex [here](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex)
 
 2) However, I recommend for New Zealand Freeview that you add https://nzxmltv.github.io/xmltv/guide.xml when you are presented with XMLTV Guide step from the DVR Setup. 
+***
+
+### Extras - Optional
+
+If you want to run the tellytv silently you can follow [these steps](https://github.com/Fruityski/Plex-Live-TV-DVR-with-no-TV-tuner-or-aerial/wiki/Silently-running-Tellytv), alternatively if you want to run this as a windows service telly has a guide [here](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Windows-Service)
 
 
 Cheers, and Enjoy. 
-
-
