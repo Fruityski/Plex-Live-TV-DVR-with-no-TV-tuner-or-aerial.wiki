@@ -1,13 +1,42 @@
 ## Overview
-I am assuming you have a plex media server installed and setup. 
+I am assuming you have a plex media server installed and setup with **plex pass**. 
 1) Download [Tellytv](https://github.com/tellytv/telly/releases/tag/1.1.0.6)
 ![](https://raw.githubusercontent.com/wiki/tellytv/telly/images/windows/windows-00b.png)
+2) Download [FFMpeg](https://www.ffmpeg.org/download.html#build-windows)
+3) Source your m3u8 file, I use the one for NZ Freeview provided by [Matt Huisman](http://i.mjh.nz/)
+Check out his website [here](https://www.matthuisman.nz/) and m3u8 files [here](http://i.mjh.nz/)
+He also provides XML EPG files for channels which we will need later.
+
+Although I personally use as I find it works much better. 
+https://nzxmltv.github.io/xmltv/guide.xml 
+
+## Installation: 
+Now you have the required files you can start. 
+### FFMpeg
+1) Extract and paste FFMpeg to the root directory of your C Drive, then rename the folder ffmpeg
+2) From Windows **run** ```sysdm.cpl``` 
+3) Click **Advanced** > **Environment Variables**,
+You will then need to edit the **Path** under System variables or your user profile and create a directory link to FFMpeg. 
+
+```Example: C:\FFmpeg\bin``` note Tellytv recommends that FFMpeg is installed on the root directory of your C Drive. 
+
+Now you can test that its installed correctly! 
+4) From command prompt print ```ffmpeg -codecs```
+If you get a list of codecs you have successfully installed FFMpeg. 
+
+
+
 ## tellytv
-tellytv config
-```##### telly.config.toml
+1) From the root directory of your Tellytv.exe create a text file called telly.config.toml
+With the contents below: 
+
+**telly.config.toml**
+```telly.config.toml
+##### telly.config.toml ####
+
 [Discovery]                                    
   Device-Auth = "telly123"                     
-  Device-ID = 987654321                         
+  Device-ID = 12345678                         
   Device-UUID = ""
   Device-Firmware-Name = "hdhomeruntc_atsc"
   Device-Firmware-Version = "20150826"
@@ -20,7 +49,8 @@ tellytv config
   Streams = 3
   Starting-Channel = 1
   XMLTV-Channels = true
-### FFMpeg is enabled   
+
+### FFMpeg is enabled ### 
   FFMpeg = true             
 
 [Log]
@@ -32,14 +62,25 @@ tellytv config
   Listen-Address = "0.0.0.0:6077"
 
 [[Source]]
-  Name = "FreeviewNZ"
+  Name = ""
   Provider = "Custom"
-### IPTV M3U File
+### IPTV M3U File - Example for New Zealand Freeview ###
   M3U = "http://i.mjh.nz/nz/raw-tv.m3u8"
 
   Filter = ""
   FilterKey = ""
   FilterRaw = false
-  Sort = ""```
+  Sort = ""
+```
+## Installation from Plex. 
+1) Now to add everything to plex.
+* Telly has a wonderful guide with how to install telly on Plex [here](https://github.com/tellytv/telly/wiki/Adding-Telly-to-Plex)
 
-### ffmpeg
+However, I recommend for New Zealand Freeview that you add https://nzxmltv.github.io/xmltv/guide.xml
+
+When you are presented with XMLTV Guide step from the DVR Setup. 
+
+
+Cheers, and Enjoy. 
+
+
