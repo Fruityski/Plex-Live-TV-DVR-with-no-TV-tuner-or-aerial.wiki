@@ -85,7 +85,28 @@ Now to add everything to plex.
 
 ### Extras - Optional
 
-If you want to run the tellytv silently you can follow [these steps](https://github.com/Fruityski/Plex-Live-TV-DVR-with-no-TV-tuner-or-aerial/wiki/Silently-running-Tellytv), alternatively if you want to run this as a windows service telly has a guide [here](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Windows-Service)
+Running tellytv silently
 
+Create two files in the directory of **tellytv**
+1) Create a bat file called ```starttelly.bat``` with the contents bellow be sure to update the location of telly.exe
+```
+@echo off
+cd C:\Program Files (x86)\Telly
+telly.exe
+```
+
+2) Create a VBS file in the directory of tellytv called ```tellyrun.vbs``` and include the contents bellow. 
+```
+Set oShell = CreateObject ("Wscript.Shell") 
+Dim strArgs
+strArgs = "cmd /c starttelly.bat"
+oShell.Run strArgs, 0, false
+```
+
+3) Create a shortcut of the ```tellyrun.vbs``` then **run** the command ```shell:startup``` and paste the shortcut file in the Startup directory 
+```
+Location Example C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+```
+alternatively, [here](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Windows-Service) are the instructions to run telly as a service. 
 
 Cheers, and Enjoy. 
