@@ -107,6 +107,6 @@ oShell.Run strArgs, 0, false
 ```
 Location Example C:\Users\Administrator\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 ```
-alternatively, [here](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Windows-Service) are the instructions to run telly as a service. 
+Alternatively, [here](https://github.com/tellytv/telly/wiki/Running-Telly%3A-Windows-Service) are the instructions to run telly as a service. 
 
 Cheers, and Enjoy. 
