@@ -3,7 +3,7 @@ I am assuming you have a plex media server installed and setup with **plex pass*
  
 1) Download [Tellytv](https://github.com/tellytv/telly/releases/tag/1.1.0.6)
 ![](https://raw.githubusercontent.com/wiki/tellytv/telly/images/windows/windows-00b.png)
-2) Download [FFMpeg](https://www.ffmpeg.org/download.html#build-windows)
+2) Download [FFMpeg] Binaries (https://www.gyan.dev/ffmpeg/builds/ffmpeg-tools.zip) 
 3) Source your m3u8 file, I use the one for NZ Freeview provided by [Matt Huisman](https://www.matthuisman.nz/)
 Check out his website [here](https://www.matthuisman.nz/) and m3u8 files [here](http://i.mjh.nz/)
 He also provides XML EPG files for channels which we will need later.
